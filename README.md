@@ -141,6 +141,27 @@ streamlit run app.py
 
 浏览器打开 `http://localhost:8501`。侧边栏「清空对话」可重置会话。
 
+## SQL 查询层（sql/）
+
+演示数据原本是一张拼好字符串的 CSV 宽表，没法 JOIN、没法数值聚合。`sql/` 把它规范化成关系模型，作为数据库层的最小实践：
+
+- `sql/build_db.py`：解析 CSV → 拆成 **维表 `members`**（城市 / 会员等级等维度，10 行）+ **事实表 `monthly_records`**（每月数值指标，120 行）→ 写入 SQLite（单文件库，`sqlite3` 内置零配置）；
+- `sql/queries.sql`：5 条覆盖「多表关联 + 窗口函数」的分析查询，口径与月度经营报告一一对应：
+  | 查询 | SQL 能力 | 对应报告内容 |
+  | --- | --- | --- |
+  | ① 每月 GMV Top3（JOIN + RANK 子查询） | 多表关联 + 窗口排序 | 重点会员圈选 |
+  | ② 会员各月 GMV 排名 | `RANK() OVER (PARTITION BY ...)` | 消费表现 |
+  | ③ 本月 vs 上月环比 | `LAG()` 窗口 | 消费表现环比解读 |
+  | ④ 年内滚动累计消费 | `SUM() OVER` | 累计消费口径 |
+  | ⑤ 复购率 vs 同层级均值 | JOIN + `AVG() OVER` 窗口 | 同层级对比 |
+
+```bash
+python sql/build_db.py      # 生成 data/external/shop.db（不入库，clone 后重建）
+python sql/run_queries.py   # 执行 queries.sql 并打印结果
+```
+
+也可以用 PyCharm 的 Database 工具窗直接打开 `shop.db` 逐条调试查询。
+
 ## 检索评测（eval/）
 
 RAG 答得准不准不能靠肉眼感觉，所以我给检索链路做了一套最小评测：**36 条人工标注的问答评测集 + 自动打分脚本**，直接复用线上同一个 `VectorStoreService` 与 embedding，只把写死的 `k=3` 拆开、额外测到 top-5，用来回答「固定取 3 条到底漏了什么」。

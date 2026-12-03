@@ -18,3 +18,6 @@ chroma_db/
 .vscode/
 .workbuddy/
 .DS_Store
+
+# SQLite 演示库：clone 后执行 `python sql/build_db.py` 重建
+data/external/shop.db
