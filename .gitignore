@@ -1,0 +1,20 @@
+# 密钥：绝对不能提交
+.env
+
+# 运行时产物
+__pycache__/
+*.py[cod]
+*.log
+logs/
+md5.text
+
+# 向量库：clone 后执行 `python -m rag.vector_store` 重建
+chroma_db/
+**/chroma_db/
+
+# 虚拟环境 / 编辑器 / 本地工作区数据
+.venv/
+.idea/
+.vscode/
+.workbuddy/
+.DS_Store

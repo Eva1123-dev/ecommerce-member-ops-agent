@@ -1,0 +1,11 @@
+collection_name: member_kb
+persist_directory: chroma_db
+k: 3
+data_path: data
+md5_hex_store: md5.text
+allow_knowledge_file_type: ["txt", "pdf"]  # 允许哪些文件类型
+
+chunk_size: 200  # 每个chunk的大小
+chunk_overlap: 20  # 连续两个chunk之间的重叠部分
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", " ", ""]  # 分隔符
+

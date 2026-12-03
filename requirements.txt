@@ -1,0 +1,21 @@
+# Python 3.11+（开发环境验证于 Python 3.14）
+# Web UI
+streamlit==1.67.0
+
+# Agent / 编排
+langchain==1.5.2
+langgraph==1.2.24
+langchain-core==1.8.4
+langchain-openai==1.8.5
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+
+# 向量库
+langchain-chroma==1.2.0
+chromadb==1.5.9
+
+# 配置 / 文档解析 / 网络
+PyYAML==6.0.4
+python-dotenv==1.2.4
+requests==2.34.2
+pypdf==7.2.0

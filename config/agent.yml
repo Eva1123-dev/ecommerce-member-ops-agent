@@ -1,0 +1,7 @@
+external_data_path: data/external/records.csv
+
+# 演示用的确定性 mock 数据（原来是 random.choice，每次报告结果都不同）
+# 接真实系统时，这三个工具改为从登录态 / 业务接口读取
+demo_member_id: "M1001"
+demo_month: "2025-12"
+demo_city: "深圳"
