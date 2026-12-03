@@ -1,0 +1,36 @@
+{"id": 1, "type": "直白", "question": "PLUS 会员有哪些权益？", "gold_doc": ["会员权益说明.txt"]}
+{"id": 2, "type": "直白", "question": "七天无理由退货怎么算？", "gold_doc": ["售后退换政策.txt"]}
+{"id": 3, "type": "直白", "question": "订单发货后多久能送到？", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 4, "type": "直白", "question": "优惠券的有效期是多久？", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 5, "type": "直白", "question": "数码 3C 品类怎么挑选？", "gold_doc": ["品类选购指南.txt"]}
+{"id": 6, "type": "直白", "question": "会员积分怎么获得？", "gold_doc": ["会员权益说明.txt"]}
+{"id": 7, "type": "口语", "question": "东西不想要了还能退不？", "gold_doc": ["售后退换政策.txt"]}
+{"id": 8, "type": "口语", "question": "券过期了还能用吗？", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 9, "type": "口语", "question": "我啥时候能收到货？", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 10, "type": "口语", "question": "会员到期了积分还在吗？", "gold_doc": ["会员权益说明.txt"]}
+{"id": 11, "type": "口语", "question": "买手机看哪些参数比较靠谱？", "gold_doc": ["品类选购指南.txt"]}
+{"id": 12, "type": "口语", "question": "下单后地址填错了咋办？", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 13, "type": "跨文档", "question": "用了优惠券的商品退货，券会退回来吗？", "gold_doc": ["售后退换政策.txt", "优惠券与活动规则.txt"]}
+{"id": 14, "type": "跨文档", "question": "PLUS 会员买数码产品有额外保障吗？", "gold_doc": ["会员权益说明.txt", "品类选购指南.txt"]}
+{"id": 15, "type": "跨文档", "question": "退货运费谁出，用券的部分怎么算？", "gold_doc": ["售后退换政策.txt", "优惠券与活动规则.txt"]}
+{"id": 16, "type": "跨文档", "question": "会员等级和优惠券能叠加使用吗？", "gold_doc": ["会员权益说明.txt", "优惠券与活动规则.txt"]}
+{"id": 17, "type": "跨文档", "question": "下单多久发货、超时了能退吗？", "gold_doc": ["订单与物流常见问题.txt", "售后退换政策.txt"]}
+{"id": 18, "type": "跨文档", "question": "数码产品保修和七天无理由是一回事吗？", "gold_doc": ["品类选购指南.txt", "售后退换政策.txt"]}
+{"id": 19, "type": "数字", "question": "超过 7 天还能换货吗？", "gold_doc": ["售后退换政策.txt"]}
+{"id": 20, "type": "数字", "question": "满多少元才能用这张券？", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 21, "type": "数字", "question": "一般几天能送到？", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 22, "type": "数字", "question": "会员积分有效期是几个月？", "gold_doc": ["会员权益说明.txt"]}
+{"id": 23, "type": "数字", "question": "满减活动能叠几张券？", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 24, "type": "数字", "question": "下单后多少小时内可以改地址？", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 25, "type": "反问", "question": "是不是拆了封就不能退了？", "gold_doc": ["售后退换政策.txt"]}
+{"id": 26, "type": "反问", "question": "能不能不注册会员直接领券？", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 27, "type": "反问", "question": "没收到货可以直接申请退款吗？", "gold_doc": ["订单与物流常见问题.txt", "售后退换政策.txt"]}
+{"id": 28, "type": "反问", "question": "会员等级会降级吗？", "gold_doc": ["会员权益说明.txt"]}
+{"id": 29, "type": "反问", "question": "是不是所有品类都支持七天无理由？", "gold_doc": ["售后退换政策.txt", "品类选购指南.txt"]}
+{"id": 30, "type": "反问", "question": "活动赠品能单独退吗？", "gold_doc": ["优惠券与活动规则.txt", "售后退换政策.txt"]}
+{"id": 31, "type": "术语", "question": "券码核销不了", "gold_doc": ["优惠券与活动规则.txt"]}
+{"id": 32, "type": "术语", "question": "物流一直显示揽收", "gold_doc": ["订单与物流常见问题.txt"]}
+{"id": 33, "type": "术语", "question": "PLUS 到期续费怎么算", "gold_doc": ["会员权益说明.txt"]}
+{"id": 34, "type": "术语", "question": "拆封激活后还能退不", "gold_doc": ["售后退换政策.txt"]}
+{"id": 35, "type": "术语", "question": "3C 类目比价看哪几项", "gold_doc": ["品类选购指南.txt"]}
+{"id": 36, "type": "术语", "question": "满减门槛没达标", "gold_doc": ["优惠券与活动规则.txt"]}
